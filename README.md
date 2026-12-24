@@ -29,7 +29,21 @@ TaskMate merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membant
 - Flutter Launcher Icons
 
 ## Screenshot Aplikasi
-Screenshot tampilan aplikasi TaskMate akan ditambahkan pada bagian ini.
+
+### 1. Beranda
+![Beranda](beranda.jpeg)
+
+### 2. Daftar Tugas
+![Daftar Tugas](daftar%20tugas.jpeg)
+
+### 3. Tambah Tugas
+![Tambah Tugas](tambah%20tugas.jpeg)
+
+### 4. Jadwal Kuliah
+![Jadwal Kuliah](jadwal%20kuliah.jpeg)
+
+### 5. Profil
+![Profil](profil.jpeg)
 
 ## Download APK
 **TaskMate v1.0.0**
