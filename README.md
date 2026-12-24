@@ -22,11 +22,22 @@ TaskMate merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membant
 9. Menyimpan data secara lokal menggunakan SQLite.
 
 ## Teknologi dan Paket
-- Flutter dan Dart
-- Provider
-- SQLite (sqflite)
-- Path
-- Flutter Launcher Icons
+
+- **Flutter:** 3.47.5
+- **Dart SDK:** 3.13.4
+- **Database:** SQLite
+- **State Management:** Provider 6.1.5+1
+
+### Dependencies
+- `cupertino_icons: ^1.0.8`
+- `sqflite: ^2.4.6`
+- `path: ^1.9.1`
+- `provider: ^6.1.5+1`
+
+### Dev Dependencies
+- `flutter_test`
+- `flutter_lints: ^6.0.0`
+- `flutter_launcher_icons: ^0.14.4`
 
 ## Screenshot Aplikasi
 
