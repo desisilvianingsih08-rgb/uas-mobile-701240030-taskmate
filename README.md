@@ -71,3 +71,7 @@ TaskMate merupakan aplikasi mobile berbasis Flutter yang dirancang untuk membant
 
 ## Repository
 [GitHub TaskMate](https://github.com/desisilvianingsih08-rgb/uas-mobile-701240030-taskmate)
+
+## Link Video Demo Aplikasi
+
+Video demo aplikasi TaskMate akan ditambahkan setelah proses pembuatan dan pengunggahan video selesai.
